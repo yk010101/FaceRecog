@@ -1,0 +1,5 @@
+insightface>=0.7.3
+onnxruntime-gpu>=1.16.0        # CPU用。GPU使う場合は onnxruntime-gpu に置き換え
+opencv-python>=4.8.0
+Pillow>=10.0.0
+numpy>=1.24.0
